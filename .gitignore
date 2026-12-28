@@ -1,0 +1,5 @@
+# afk-bot/.gitignore
+.env
+data/
+node_modules/
+.DS_Store
