@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Minecraft vote username autofill",
+  "version": "1.0.0",
+  "description": "Fills in your Minecraft username on your vote pages. The captcha and the Vote button stay yours.",
+  "permissions": ["storage"],
+  "action": { "default_popup": "popup.html", "default_title": "Set your Minecraft username" },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.curseforge.com/servers/minecraft/game/complex-gaming/vote*",
+        "https://*.minecraftservers.org/vote/467177*",
+        "https://*.topminecraftservers.org/vote/2515*",
+        "https://*.minecraft-server-list.com/server/411920*",
+        "https://*.minecraft-mp.com/server/179012/vote*",
+        "https://*.minecraftpocket-servers.com/server/120962/vote*",
+        "https://*.cobblemon.tools/servers/complex-cobblemon/vote*",
+        "https://*.minerank.com/complex-gaming-1-21/vote*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

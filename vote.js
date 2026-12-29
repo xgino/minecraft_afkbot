@@ -12,6 +12,7 @@ const readline = require('readline')
 const fs = require('fs')
 const path = require('path')
 
+// Changing a site? Update extension/manifest.json too, that is where the autofill runs.
 const SITES = [
   { name: 'curseforge', url: 'https://www.curseforge.com/servers/minecraft/game/complex-gaming/vote' },
   { name: 'minecraftservers.org', url: 'https://minecraftservers.org/vote/467177' },
@@ -104,7 +105,7 @@ function showCurrent () {
   const site = queue[0]
   copyUsername()
   openTab(site.url)
-  console.log(`\n\x1b[36m[${total - queue.length + 1}/${total}] ${site.name}\x1b[0m  paste your username (Cmd+V), do the captcha, click Vote`)
+  console.log(`\n\x1b[36m[${total - queue.length + 1}/${total}] ${site.name}\x1b[0m  check your username (Cmd+V if it is empty), do the captcha, click Vote`)
   console.log('Enter = I voted, !skip = next, !stop = stop for now')
 }
 
